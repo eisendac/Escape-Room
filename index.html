@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pixel Escape Room</title>
+
+  <!-- Pixel font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating particles -->
+<div class="particles"></div>
+
+<div class="room">
+  <div class="container">
+    
+    <h1>🗝️ Escape Room</h1>
+
+    <p class="clue">
+      You find a locked wooden chest… 📦<br><br>
+      A note reads:<br>
+      “Three letters reveal the way.”
+    </p>
+
+    <div class="lock-panel">
+      <div class="code-inputs">
+        <input maxlength="1" class="letter" id="l1">
+        <input maxlength="1" class="letter" id="l2">
+        <input maxlength="1" class="letter" id="l3">
+      </div>
+    </div>
+
+    <button onclick="checkCode()">Unlock 🔓</button>
+    <p id="result"></p>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
